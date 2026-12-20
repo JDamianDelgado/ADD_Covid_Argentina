@@ -154,7 +154,7 @@ Si el CSV no está incluido en el repositorio, descargarlo desde [Coronavirus in
 
 Para reproducir las cifras de este proyecto se necesita la misma versión utilizada en el análisis; su fecha de corte aún no está documentada.
 
-Colocar `Covid19Casos.csv` en la misma carpeta que `PRACTICA_REAL.ipynb`, ya que el notebook utiliza esta ruta relativa:
+Colocar `Covid19Casos.csv` en la misma carpeta que `analisis_covid19_Arg.ipynb`, ya que el notebook utiliza esta ruta relativa:
 
 ```python
 df = pd.read_csv("Covid19Casos.csv")
@@ -166,7 +166,7 @@ df = pd.read_csv("Covid19Casos.csv")
 python -m notebook
 ```
 
-Abrir `PRACTICA_REAL.ipynb` y ejecutar las celdas en orden, desde el inicio. También puede abrirse en VS Code seleccionando el entorno virtual como kernel.
+Abrir `analisis_covid19_Arg.ipynb` y ejecutar las celdas en orden, desde el inicio. También puede abrirse en VS Code seleccionando el entorno virtual como kernel.
 
 El archivo contiene millones de registros, por lo que la carga y el procesamiento pueden requerir una cantidad considerable de memoria RAM. Utilizar otra versión del dataset puede producir resultados distintos.
 
